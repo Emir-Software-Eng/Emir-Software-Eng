@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t">
+<title id="t">The name emir drawn as one line that turns into a heartbeat, a play button and a message bubble</title>
+<style>
+.p{stroke-dasharray:70 1000;stroke-dashoffset:70;animation:run 7s linear infinite}
+@keyframes run{to{stroke-dashoffset:-1000}}
+@media (prefers-reduced-motion:reduce){.p{animation:none;opacity:0}}
+</style>
+<rect width="1200" height="360" rx="20" fill="#0d2b33"/>
+<g fill="none" stroke="#e6f1ef" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 180H180A50 50 0 1 0 165 215"/>
+<path d="M225 230V130M225 170a35 40 0 0 1 70 0V230M295 170a35 40 0 0 1 70 0V230"/>
+<path d="M415 230V135"/>
+<path d="M465 230V130M465 180a50 50 0 0 1 50-50"/>
+</g>
+<circle cx="415" cy="98" r="12" fill="#ff6b4a"/>
+<g fill="none" stroke="#e6f1ef" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M515 130c32 0 30 50 62 50H620l16-24 16 24 20-86 28 172 22-104 14 18H790V122L880 180 790 238V180M880 180H945V142a18 18 0 0 1 18-18H1067a18 18 0 0 1 18 18V200a18 18 0 0 1-18 18H1000L972 244V218H963a18 18 0 0 1-18-18V180M1085 180H1200"/>
+</g>
+<path class="p" pathLength="1000" fill="none" stroke="#ff6b4a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M515 130c32 0 30 50 62 50H620l16-24 16 24 20-86 28 172 22-104 14 18H790V122L880 180H945V142a18 18 0 0 1 18-18H1067a18 18 0 0 1 18 18V180H1200"/>
+<g fill="#e6f1ef"><circle cx="985" cy="171" r="6"/><circle cx="1015" cy="171" r="6"/><circle cx="1045" cy="171" r="6"/></g>
+</svg>
