@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="The name emir drawn as one line that turns into a heartbeat, a play button and a message bubble">
+<img src="assets/hero.svg" width="100%" alt="The word crux, linked to the stars of the Crux constellation">
 
 ### Hi, I'm Emir
 

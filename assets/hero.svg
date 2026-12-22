@@ -1,21 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t">
-<title id="t">The name emir drawn as one line that turns into a heartbeat, a play button and a message bubble</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+<title id="t">The word crux, with the crossing point of the x linked to the Crux constellation, the Southern Cross</title>
 <style>
-.p{stroke-dasharray:70 1000;stroke-dashoffset:70;animation:run 7s linear infinite}
-@keyframes run{to{stroke-dashoffset:-1000}}
-@media (prefers-reduced-motion:reduce){.p{animation:none;opacity:0}}
+.p{stroke-dasharray:9 200;stroke-dashoffset:9;animation:run 6s ease-in-out infinite}
+@keyframes run{60%,100%{stroke-dashoffset:-101}}
+.h{transform-origin:980px 150px;opacity:0;animation:halo 6s ease-out infinite}
+@keyframes halo{0%,54%{opacity:0;transform:scale(.4)}60%{opacity:.7}85%,100%{opacity:0;transform:scale(2.6)}}
+.s{animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.75}}
+@media (prefers-reduced-motion:reduce){.p,.h,.s{animation:none}.p{opacity:0}}
 </style>
-<rect width="1200" height="360" rx="20" fill="#0d2b33"/>
+<rect width="1200" height="300" rx="20" fill="#0d2b33"/>
+<g fill="#e6f1ef" opacity=".28"><circle cx="668" cy="72" r="2"/><circle cx="742" cy="226" r="2.500"/><circle cx="826" cy="58" r="1.500"/><circle cx="868" cy="244" r="2"/><circle cx="1088" cy="66" r="2.500"/><circle cx="1126" cy="196" r="2"/><circle cx="1070" cy="250" r="1.500"/><circle cx="640" cy="248" r="1.500"/></g>
 <g fill="none" stroke="#e6f1ef" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
-<path d="M80 180H180A50 50 0 1 0 165 215"/>
-<path d="M225 230V130M225 170a35 40 0 0 1 70 0V230M295 170a35 40 0 0 1 70 0V230"/>
-<path d="M415 230V135"/>
-<path d="M465 230V130M465 180a50 50 0 0 1 50-50"/>
+<path d="M165 115A50 50 0 1 0 165 185"/>
+<path d="M226 200V100M226 150a50 50 0 0 1 48-50"/>
+<path d="M322 100V156a44 44 0 0 0 88 0V100M410 156V200"/>
+<path d="M462 100L562 200M562 100L462 200"/>
 </g>
-<circle cx="415" cy="98" r="12" fill="#ff6b4a"/>
-<g fill="none" stroke="#e6f1ef" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-<path d="M515 130c32 0 30 50 62 50H620l16-24 16 24 20-86 28 172 22-104 14 18H790V122L880 180 790 238V180M880 180H945V142a18 18 0 0 1 18-18H1067a18 18 0 0 1 18 18V200a18 18 0 0 1-18 18H1000L972 244V218H963a18 18 0 0 1-18-18V180M1085 180H1200"/>
+<path d="M596 150H980" stroke="#e6f1ef" stroke-opacity=".22" stroke-width="2"/>
+<g stroke="#e6f1ef" stroke-opacity=".55" stroke-width="2"><path d="M974.400 92.400L990.600 260.200M916.200 164.700L1030.400 138.400"/></g>
+<path class="p" pathLength="100" d="M512 150H980" fill="none" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round"/>
+<g fill="#e6f1ef">
+<circle class="s" cx="990.600" cy="260.200" r="9"/>
+<circle class="s" style="animation-delay:.9s" cx="916.200" cy="164.700" r="8"/>
+<circle class="s" style="animation-delay:1.700s" cx="974.400" cy="92.400" r="7"/>
+<circle class="s" style="animation-delay:2.500s" cx="1030.400" cy="138.400" r="5.500"/>
+<circle class="s" style="animation-delay:3.200s" cx="1008.600" cy="184.600" r="3.500"/>
 </g>
-<path class="p" pathLength="1000" fill="none" stroke="#ff6b4a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M515 130c32 0 30 50 62 50H620l16-24 16 24 20-86 28 172 22-104 14 18H790V122L880 180H945V142a18 18 0 0 1 18-18H1067a18 18 0 0 1 18 18V180H1200"/>
-<g fill="#e6f1ef"><circle cx="985" cy="171" r="6"/><circle cx="1015" cy="171" r="6"/><circle cx="1045" cy="171" r="6"/></g>
+<circle class="h" cx="980" cy="150" r="14" fill="none" stroke="#ff6b4a" stroke-width="2.500"/>
+<g fill="#ff6b4a"><circle cx="512" cy="150" r="13"/><circle cx="980" cy="150" r="6"/></g>
 </svg>
