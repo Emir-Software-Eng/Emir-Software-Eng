@@ -34,6 +34,7 @@
 <b><a href="https://github.com/Emir-Software-Eng/SmishingDetector-New">SmishingDetector</a></b><br>
 <sub>A desktop app that predicts whether a text message, pasted or read from a screenshot, is a phishing attempt.</sub><br>
 <sub><i>Python · TF-IDF text model · Tesseract OCR · CustomTkinter</i></sub>
+<details><summary><sub>See it catch a message</sub></summary><img src="assets/smishing-app.png" width="100%" alt="SmishingDetector window with three messages labelled Legit, Spam and Smishing"></details>
 </td>
 </tr>
 </table>
