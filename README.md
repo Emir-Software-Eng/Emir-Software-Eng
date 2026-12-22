@@ -16,7 +16,7 @@
 <sub>Health self-monitoring for astronauts, a team project for the NASA Space Apps Challenge 2026.</sub><br>
 <sub><b>My part:</b> design tokens, glove-sized controls, alert and status screens, and the rotatable 3D astronaut.</sub><br>
 <sub><i>TypeScript · React · Three.js · Tailwind CSS</i></sub>
-<details><summary><sub>See the status screen</sub></summary><img src="assets/astrovital-status.jpg" width="100%" alt="AstroVital status screen: a 3D astronaut with labelled body systems beside the latest vital signs"></details>
+<details><summary><sub>See the 3D astronaut</sub></summary><img src="assets/astrovital-spin.gif" width="100%" alt="The 3D astronaut turning once, with lines to each labelled body system"></details>
 </td>
 </tr>
 <tr>
